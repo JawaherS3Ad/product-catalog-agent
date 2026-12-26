@@ -1,0 +1,786 @@
+{
+ "supplied": [
+  {
+   "query": "hex bolt m12 50",
+   "expected": "P-0001",
+   "got": "P-0001",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.036,
+   "gap": 0.068,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "FST-HB-M12X50",
+   "expected": "P-0001",
+   "got": "P-0001",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.269,
+   "gap": 0.509,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "18 watt led panel",
+   "expected": "P-0032",
+   "got": "P-0032",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.884,
+   "gap": 0.186,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "heavy duty galvanised hex bolt m12",
+   "expected": "P-0002",
+   "got": "P-0002",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.014,
+   "gap": 0.26,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "CBL-PVC-25",
+   "expected": "P-0011",
+   "got": "P-0011",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.085,
+   "gap": 0.399,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "mcb 63 amp c curve",
+   "expected": "P-0024",
+   "got": "P-0024",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.909,
+   "gap": 0.247,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "armoured cable 6mm",
+   "expected": "P-0022",
+   "got": "P-0022",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.024,
+   "gap": 0.176,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "brass cable gland pg16",
+   "expected": "P-0018",
+   "got": "P-0018",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.023,
+   "gap": 0.143,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "TORQMAX",
+   "expected": "P-0043",
+   "got": "P-0043",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.0,
+   "gap": 0.165,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "wd40",
+   "expected": "P-0055",
+   "got": "P-0055",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.847,
+   "gap": 0.835,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "elcb",
+   "expected": "P-0026",
+   "got": "P-0026",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.103,
+   "gap": 0.082,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "hard hat with vents",
+   "expected": "P-0049",
+   "got": "P-0049",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.756,
+   "gap": 0.129,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "rust loosener can",
+   "expected": "P-0055",
+   "got": "P-0055",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.349,
+   "gap": 0.207,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "disposable hand protection",
+   "expected": "P-0050",
+   "got": "P-0050",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.481,
+   "gap": 0.296,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "fluorescent worker jacket",
+   "expected": "P-0052",
+   "got": "P-0052",
+   "top1": true,
+   "shown_first": false,
+   "position": 1,
+   "score": 0.068,
+   "gap": 0.013,
+   "status": "not_found",
+   "confidently_wrong": false
+  },
+  {
+   "query": "spike arrestor for switchboard",
+   "expected": "P-0029",
+   "got": "P-0029",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.411,
+   "gap": 0.314,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "dynabolt",
+   "expected": "P-0007",
+   "got": "P-0009",
+   "top1": false,
+   "shown_first": false,
+   "position": 16,
+   "score": 0.115,
+   "gap": 0.009,
+   "status": "needs_clarification",
+   "confidently_wrong": false
+  },
+  {
+   "query": "tape measure 5m",
+   "expected": "P-0041",
+   "got": "P-0041",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 1.045,
+   "gap": 0.821,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "8 way distribution board",
+   "expected": "P-0028",
+   "got": "P-0028",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.968,
+   "gap": 0.755,
+   "status": "selected",
+   "confidently_wrong": false
+  },
+  {
+   "query": "steel toe boots size 7",
+   "expected": "P-0053",
+   "got": "P-0053",
+   "top1": true,
+   "shown_first": true,
+   "position": 1,
+   "score": 0.96,
+   "gap": 0.86,
+   "status": "selected",
+   "confidently_wrong": false
+  }
+ ],
+ "extra": [
+  {
+   "query": "m16 hex bolt",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0009"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "flat washer for m12",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0005"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "cat6 cable box",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0015"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "rg6 coax",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0016"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "200mm cable ties",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0019"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "36w led panel",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0033"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "ceiling fan",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0034"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "wireless doorbell",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0035"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "cordless drill with batteries",
+   "expect": "select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0044",
+    "P-0047"
+   ],
+   "ok": false,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "angle grinder 4 inch",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0045"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "clear safety goggles",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0051"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "silicone sealant",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0054"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "gate valve 50mm",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0061"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "1/2 inch bib tap",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0060"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "copper busbar",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "0090012"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "MCB-32A-B",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0025"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "cbl-arm-40",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0013"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "phillips screwdriver",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0040"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "tool to tighten bolts to an exact torque",
+   "expect": "select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0043"
+   ],
+   "ok": false,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "glue for metal",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0056"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "plug in timer",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0036"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "spanner 12mm",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0037"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "safety boots size 7",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0053"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "metal clad socket",
+   "expect": "select",
+   "status": "selected",
+   "shown": [
+    "P-0031"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "cable gland pg16",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0017",
+    "P-0018"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "led panel",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0033",
+    "P-0032"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "2 gang socket",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0030",
+    "P-0031"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "SW-2G-13A",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0030",
+    "P-0031"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "mcb 63a",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0023",
+    "P-0024"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "cordless drill 18v",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0044",
+    "P-0047"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "armoured cable",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0013",
+    "P-0022"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "hex bolt",
+   "expect": "clarify",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0001",
+    "P-0003",
+    "P-0009",
+    "P-0002"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "safety boots size 9",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0053"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "mcb 40a curve c",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0024",
+    "P-0025"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "led panel 60w",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0033",
+    "P-0032"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "hex bolt m20 x 80mm",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0009",
+    "P-0003",
+    "P-0001",
+    "P-0002"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "pvc pipe 50mm",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0058"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "cable tie 300mm",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0019",
+    "P-0013"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "spanner 17mm",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0038",
+    "P-0037"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "ceiling fan 48 inch",
+   "expect": "not_select",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0034"
+   ],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "office chair",
+   "expect": "not_found",
+   "status": "not_found",
+   "shown": [],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "laptop",
+   "expect": "not_found",
+   "status": "not_found",
+   "shown": [],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "paint brush",
+   "expect": "not_found",
+   "status": "not_found",
+   "shown": [],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "water heater",
+   "expect": "not_found",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0060",
+    "P-0058"
+   ],
+   "ok": false,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "generator 5kva",
+   "expect": "not_found",
+   "status": "not_found",
+   "shown": [],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "solar panel",
+   "expect": "not_found",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0032",
+    "P-0033",
+    "P-0014",
+    "P-0028"
+   ],
+   "ok": false,
+   "confidently_wrong": false,
+   "held_out": true
+  },
+  {
+   "query": "concrete mixer",
+   "expect": "not_found",
+   "status": "needs_clarification",
+   "shown": [
+    "P-0007"
+   ],
+   "ok": false,
+   "confidently_wrong": false,
+   "held_out": false
+  },
+  {
+   "query": "bluetooth speaker",
+   "expect": "not_found",
+   "status": "not_found",
+   "shown": [],
+   "ok": true,
+   "confidently_wrong": false,
+   "held_out": true
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "P-0001": {
+  "also_called": [
+   "M12 bolt",
+   "Grade 8.8 bolt",
+   "Zinc-plated bolt",
+   "Hexagon head bolt",
+   "Coarse thread bolt",
+   "50mm shank bolt"
+  ],
+  "stands_out": "Features a 50mm shank and zinc plating compared to the HD outdoor version."
+ },
+ "P-0002": {
+  "also_called": [
+   "Galvanised bolt",
+   "Heavy-duty bolt",
+   "Outdoor bolt",
+   "Structural bolt",
+   "Hot-dip bolt",
+   "M12 HD bolt"
+  ],
+  "stands_out": "Hot-dip galvanised and heavy-duty for outdoor structural use."
+ },
+ "P-0003": {
+  "also_called": [
+   "M10 bolt",
+   "40mm shank bolt",
+   "Grade 8.8 bolt",
+   "Zinc-plated bolt",
+   "Coarse thread bolt",
+   "Hexagon bolt"
+  ],
+  "stands_out": "Smaller M10 size with a 40mm shank."
+ },
+ "P-0004": {
+  "also_called": [
+   "M12 nut",
+   "Grade 8 nut",
+   "Zinc-plated nut",
+   "Hexagon nut",
+   "Coarse thread nut",
+   "M12 fastening"
+  ],
+  "stands_out": "It is a hexagon nut to suit M12 coarse thread rather than a bolt."
+ },
+ "P-0005": {
+  "also_called": [
+   "M12 washer",
+   "Flat washer",
+   "Zinc-plated washer",
+   "24mm washer",
+   "Round washer",
+   "M12 flat"
+  ],
+  "stands_out": "Flat washer with a 24mm outer diameter."
+ },
+ "P-0006": {
+  "also_called": [
+   "Socket cap screw",
+   "M8 screw",
+   "Hex drive screw",
+   "Black oxide screw",
+   "Socket screw",
+   "Cap head screw"
+  ],
+  "stands_out": "Black oxide socket cap head with hex drive."
+ },
+ "P-0007": {
+  "also_called": [
+   "Concrete anchor",
+   "Expansion anchor",
+   "Sleeve anchor",
+   "Masonry anchor",
+   "10x100mm anchor",
+   "Concrete fixing"
+  ],
+  "stands_out": "Sleeve-type expansion anchor specifically for concrete fixing."
+ },
+ "P-0008": {
+  "also_called": [
+   "Pan head screw",
+   "Phillips screw",
+   "Self tapping screw",
+   "4x30mm screw",
+   "Sheet metal screw",
+   "Old screw"
+  ],
+  "stands_out": "Discontinued line featuring a pan head and Phillips drive."
+ },
+ "P-0009": {
+  "also_called": [
+   "M16 bolt",
+   "Heavy bracketry bolt",
+   "Grade 8.8 bolt",
+   "Zinc-plated bolt",
+   "80mm bolt",
+   "Large hex bolt"
+  ],
+  "stands_out": "Larger M16 size with an 80mm length for heavy bracketry."
+ },
+ "P-0010": {
+  "also_called": [
+   "single core wire",
+   "copper cable",
+   "450/750V wire",
+   "PVC insulated wire"
+  ],
+  "stands_out": "It is a single core 1.5 sq mm copper cable."
+ },
+ "P-0011": {
+  "also_called": [
+   "single core 2.5",
+   "copper wire 2.5mm",
+   "house wire",
+   "PVC insulated cable"
+  ],
+  "stands_out": ""
+ },
+ "P-0012": {
+  "also_called": [
+   "twin and earth",
+   "domestic wiring cable",
+   "flat PVC cable",
+   "house wiring wire"
+  ],
+  "stands_out": "It is a flat twin and earth cable for fixed domestic wiring."
+ },
+ "P-0013": {
+  "also_called": [
+   "steel wire armoured",
+   "underground cable",
+   "SWA cable",
+   "XLPE cable"
+  ],
+  "stands_out": "It is a steel wire armoured XLPE cable rated for direct burial."
+ },
+ "P-0014": {
+  "also_called": [
+   "flex cord",
+   "appliance wire",
+   "multi-strand cable",
+   "panel wiring wire"
+  ],
+  "stands_out": "It is a multi-strand flexible PVC cable for appliance and panel wiring."
+ },
+ "P-0015": {
+  "also_called": [
+   "ethernet cable",
+   "UTP cable",
+   "LAN cable",
+   "pull box cable"
+  ],
+  "stands_out": "It is a solid copper UTP Cat6 network cable in a 305 metre pull box."
+ },
+ "P-0016": {
+  "also_called": [
+   "antenna cable",
+   "TV cable",
+   "satellite wire",
+   "75 ohm cable"
+  ],
+  "stands_out": "It has 75 ohm impedance with foil and braid screen for satellite runs."
+ },
+ "P-0017": {
+  "also_called": [
+   "plastic cable gland",
+   "PG16 connector",
+   "nylon gland",
+   "IP68 cable gland"
+  ],
+  "stands_out": "It is made of nylon with a PG16 thread."
+ },
+ "P-0018": {
+  "also_called": [
+   "metal cable gland",
+   "brass connector",
+   "nickel plated gland",
+   "PG16 brass gland"
+  ],
+  "stands_out": "It is made of nickel plated brass with a PG16 thread."
+ },
+ "P-0019": {
+  "also_called": [
+   "zip tie",
+   "tie wrap",
+   "plastic cable tie",
+   "nylon tie"
+  ],
+  "stands_out": "It is a nylon 66 self-locking tie supplied in a bag of 100."
+ },
+ "P-0020": {
+  "also_called": [
+   "plastic trunking",
+   "wire conduit",
+   "sticky back trunking",
+   "PVC raceway"
+  ],
+  "stands_out": "It features a self-adhesive backing and a clip-on lid in a 2 metre length."
+ },
+ "P-0021": {
+  "also_called": [
+   "ring terminal",
+   "copper lug",
+   "crimping lug",
+   "terminal connector"
+  ],
+  "stands_out": "It is a tinned copper ring terminal lug designed for 2.5 sq mm cable."
+ },
+ "P-0022": {
+  "also_called": [
+   "heavy armoured cable",
+   "6mm SWA",
+   "direct burial wire",
+   "XLPE armoured cable"
+  ],
+  "stands_out": ""
+ },
+ "P-0023": {
+  "also_called": [
+   "63a breaker",
+   "single pole mcb",
+   "6ka circuit breaker",
+   "fuse switch",
+   "overload protector"
+  ],
+  "stands_out": "Features 63 amp capacity and 6kA breaking capacity without curve specification."
+ },
+ "P-0024": {
+  "also_called": [
+   "curve c mcb",
+   "63a c curve",
+   "single pole breaker",
+   "6ka mcb",
+   "current limiter"
+  ],
+  "stands_out": "Includes C tripping curve and 6kA capacity."
+ },
+ "P-0025": {
+  "also_called": [
+   "32a b curve",
+   "curve b breaker",
+   "single pole mcb",
+   "32 amp breaker",
+   "safety switch"
+  ],
+  "stands_out": "Lower 32 amp rating with B tripping curve."
+ },
+ "P-0026": {
+  "also_called": [
+   "residual current device",
+   "earth leak breaker",
+   "40a rcd",
+   "30ma breaker",
+   "double pole rccb"
+  ],
+  "stands_out": "Double pole residual current circuit breaker with 30mA sensitivity."
+ },
+ "P-0027": {
+  "also_called": [
+   "cartridge fuse",
+   "100a fuse link",
+   "hrc cartridge",
+   "size 00 fuse",
+   "heavy duty fuse"
+  ],
+  "stands_out": "High rupturing capacity cartridge fuse link in size 00 at 100 amp."
+ },
+ "P-0028": {
+  "also_called": [
+   "spn board",
+   "8 way consumer unit",
+   "empty fuse box",
+   "single phase board",
+   "distribution panel"
+  ],
+  "stands_out": "Eight way single phase and neutral distribution board that ships empty."
+ },
+ "P-0029": {
+  "also_called": [
+   "surge arrester",
+   "type 2 spd",
+   "lightning protector",
+   "40ka surge device",
+   "voltage spike guard"
+  ],
+  "stands_out": "Type 2 surge arrester for distribution boards with 40kA maximum discharge."
+ },
+ "P-0030": {
+  "also_called": [
+   "Double Wall Plug",
+   "13A Dual Socket",
+   "White Plug Socket",
+   "Two Gang Outlet",
+   "Electrical Wall Sockets"
+  ],
+  "stands_out": "Features a white moulded finish."
+ },
+ "P-0031": {
+  "also_called": [
+   "Heavy Duty Socket",
+   "Garage Plug Socket",
+   "Metal Double Socket",
+   "Industrial Wall Plug",
+   "13A Metal Socket"
+  ],
+  "stands_out": "Metal clad finish specifically for workshop use."
+ },
+ "P-0032": {
+  "also_called": [
+   "Square LED Light",
+   "Recessed Ceiling Light",
+   "Neutral White Panel",
+   "18W Ceiling Light"
+  ],
+  "stands_out": ""
+ },
+ "P-0033": {
+  "also_called": [
+   "Bright LED Panel",
+   "Recessed Office Light",
+   "36W Ceiling Light",
+   "Square Panel Light"
+  ],
+  "stands_out": ""
+ },
+ "P-0034": {
+  "also_called": [
+   "Large Ceiling Fan",
+   "Cooling Fan",
+   "Three Blade Fan",
+   "Fan with Regulator"
+  ],
+  "stands_out": "Has a 56 inch sweep and comes with a wall regulator."
+ },
+ "P-0035": {
+  "also_called": [
+   "Door Chime",
+   "Wireless Doorbell",
+   "Battery Door Bell",
+   "Remote Doorbell"
+  ],
+  "stands_out": "Battery powered wireless door chime with 36 melodies and 100m range."
+ },
+ "P-0036": {
+  "also_called": [
+   "Plug-in Timer",
+   "Socket Timer",
+   "7 Day Timer",
+   "Programmable Timer"
+  ],
+  "stands_out": "Plug-in digital timer switch with 24 hour and 7 day programmes."
+ },
+ "P-0037": {
+  "also_called": [
+   "12mm wrench",
+   "chrome spanner",
+   "mirror polished spanner",
+   "metric spanner",
+   "hand tool"
+  ],
+  "stands_out": "It is a single 12mm size rather than a fourteen piece set."
+ },
+ "P-0038": {
+  "also_called": [
+   "spanner kit",
+   "wrench set",
+   "combination spanners",
+   "tool roll",
+   "8 to 24mm set"
+  ],
+  "stands_out": "It is a fourteen piece set in a roll pouch rather than an individual spanner."
+ },
+ "P-0039": {
+  "also_called": [
+   "lineman pliers",
+   "electricians pliers",
+   "insulated pliers",
+   "vde pliers",
+   "200mm pliers"
+  ],
+  "stands_out": "It is VDE 1000V rated insulated pliers."
+ },
+ "P-0040": {
+  "also_called": [
+   "phillips screwdriver",
+   "ph2 driver",
+   "number 2 screwdriver",
+   "insulated screwdriver",
+   "star screwdriver"
+  ],
+  "stands_out": "It features a Phillips number 2 head with a 100mm blade and insulated handle."
+ },
+ "P-0041": {
+  "also_called": [
+   "tape measure",
+   "5m tape",
+   "steel tape",
+   "measuring tool",
+   "autolock tape"
+  ],
+  "stands_out": "It is a five metre steel tape with auto lock and belt clip."
+ },
+ "P-0042": {
+  "also_called": [
+   "legacy brand",
+   "torqmax tool",
+   "old catalogue item",
+   "unspecified product"
+  ],
+  "stands_out": "It is a legacy brand listing with no specification recorded."
+ },
+ "P-0043": {
+  "also_called": [
+   "click torque wrench",
+   "half inch torque tool",
+   "calibrated wrench",
+   "210nm torque wrench",
+   "garage tool"
+  ],
+  "stands_out": "It is a click-type torque wrench with a half inch drive and 40 to 210 Nm range."
+ },
+ "P-0044": {
+  "also_called": [
+   "18V drill driver",
+   "brushless drill",
+   "skin tool",
+   "power drill bare unit",
+   "hand drill"
+  ],
+  "stands_out": "It is a bare unit without battery."
+ },
+ "P-0045": {
+  "also_called": [
+   "4 inch grinder",
+   "side grinder",
+   "disc cutter",
+   "720W grinder",
+   "angle tool"
+  ],
+  "stands_out": "It features a 720 watt motor with side handle and guard."
+ },
+ "P-0046": {
+  "also_called": [
+   "185mm saw",
+   "electric hand saw",
+   "bench saw",
+   "timber saw",
+   "1400W saw"
+  ],
+  "stands_out": "It features a 1400 watt motor with rip fence and TCT blade."
+ },
+ "P-0047": {
+  "also_called": [
+   "18V drill set",
+   "battery drill kit",
+   "drill with charger",
+   "combi drill kit",
+   "power drill package"
+  ],
+  "stands_out": "It includes two 4.0Ah batteries, charger and case."
+ },
+ "P-0048": {
+  "also_called": [
+   "hard hat",
+   "industrial helmet",
+   "white hat",
+   "head protection",
+   "site helmet",
+   "six point helmet"
+  ],
+  "stands_out": "Features a six point harness and white color without vents."
+ },
+ "P-0049": {
+  "also_called": [
+   "vented hard hat",
+   "ratchet helmet",
+   "chin strap hat",
+   "breathable helmet",
+   "site safety hat",
+   "vented hat"
+  ],
+  "stands_out": "Includes ventilation, a ratchet harness, and a chin strap."
+ },
+ "P-0050": {
+  "also_called": [
+   "examination gloves",
+   "powder free gloves",
+   "medium nitrile gloves",
+   "disposable gloves",
+   "medical gloves",
+   "gloves box"
+  ],
+  "stands_out": "Comes in a box of 100 medium powder-free nitrile examination gloves."
+ },
+ "P-0051": {
+  "also_called": [
+   "clear safety specs",
+   "polycarbonate goggles",
+   "anti-fog eyewear",
+   "indirect vent goggles",
+   "protective glasses",
+   "eye protection"
+  ],
+  "stands_out": "Has anti-fog polycarbonate clear lenses and indirect vents."
+ },
+ "P-0052": {
+  "also_called": [
+   "hi vis vest",
+   "reflective vest",
+   "orange safety vest",
+   "class 2 vest",
+   "high viz",
+   "site vest"
+  ],
+  "stands_out": "Class 2 orange high visibility vest with reflective tape."
+ },
+ "P-0053": {
+  "also_called": [
+   "steel toe boots",
+   "work boots",
+   "size 7 boots",
+   "safety footwear",
+   "toe cap boots",
+   "protective boots"
+  ],
+  "stands_out": "Features a steel toe cap in size 7 with price under review."
+ },
+ "P-0054": {
+  "also_called": [
+   "clear silicone",
+   "neutral cure silicone",
+   "bathroom sealant",
+   "glass sealant",
+   "silicone cartridge",
+   "waterproofing glue"
+  ],
+  "stands_out": "It is a clear neutral cure silicone sealant in a 300ml cartridge."
+ },
+ "P-0055": {
+  "also_called": [
+   "wd40 spray",
+   "water displacer",
+   "penetrating oil",
+   "lubricant aerosol",
+   "rust stopper",
+   "workshop spray"
+  ],
+  "stands_out": "It is a 400ml aerosol providing penetrating lubrication and water displacement."
+ },
+ "P-0056": {
+  "also_called": [
+   "epoxy glue",
+   "metal adhesive",
+   "masonry glue",
+   "rapid set epoxy",
+   "twin syringe glue",
+   "two part glue"
+  ],
+  "stands_out": "It is a rapid set 25ml twin syringe for metal and masonry."
+ },
+ "P-0057": {
+  "also_called": [
+   "electrical tape",
+   "black tape",
+   "pvc tape",
+   "insulating tape",
+   "flame retardant tape",
+   "wiring tape"
+  ],
+  "stands_out": "It is a flame retardant black PVC tape measuring 19mm by 20m."
+ },
+ "P-0058": {
+  "also_called": [
+   "plastic water pipe",
+   "rigid conduit",
+   "three metre tubing",
+   "pressure tube",
+   "25mm plastic conduit",
+   "water supply pipe"
+  ],
+  "stands_out": "Rigid PVC pressure pipe with a 25mm bore and three metre length."
+ },
+ "P-0059": {
+  "also_called": [
+   "90 degree bend",
+   "solvent weld joint",
+   "plastic elbow",
+   "25mm corner fitting",
+   "pipe connector",
+   "right angle bend"
+  ],
+  "stands_out": "Solvent weld PVC elbow with a 90 degree angle at 25mm."
+ },
+ "P-0060": {
+  "also_called": [
+   "outdoor tap",
+   "garden faucet",
+   "water spigot",
+   "brass spigot",
+   "chrome wall tap",
+   "half inch faucet"
+  ],
+  "stands_out": "Brass bib tap featuring a chrome finish and half inch BSP inlet."
+ },
+ "P-0061": {
+  "also_called": [
+   "isolating valve",
+   "water shut off",
+   "flanged valve",
+   "cast iron valve",
+   "industrial gate valve",
+   "main water valve"
+  ],
+  "stands_out": "Cast iron bodied non-rising stem gate valve of 50mm nominal bore."
+ },
+ "0090012": {
+  "also_called": [
+   "100A Busbar",
+   "Tinned Copper Bar",
+   "Distribution Bar",
+   "1 Metre Busbar"
+  ],
+  "stands_out": "Tinned copper busbar with a 100 amp rating and 1 metre length."
+ },
+ "0090013": {
+  "also_called": [
+   "IP65 Box",
+   "Polycarbonate Box",
+   "Waterproof Enclosure",
+   "Junction Box"
+  ],
+  "stands_out": "Polycarbonate enclosure with IP65 rating and 300 x 200 x 150mm dimensions."
+ }
+}

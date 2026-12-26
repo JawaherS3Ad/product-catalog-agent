@@ -1,0 +1,164 @@
+[
+ {
+  "query": "hex bolt m12 50",
+  "should": "pick",
+  "got": "ask",
+  "result": "ask"
+ },
+ {
+  "query": "elcb",
+  "should": "pick",
+  "got": "P-0026",
+  "result": "right"
+ },
+ {
+  "query": "rust loosener can",
+  "should": "pick",
+  "got": "P-0055",
+  "result": "right"
+ },
+ {
+  "query": "disposable hand protection",
+  "should": "pick",
+  "got": "P-0050",
+  "result": "right"
+ },
+ {
+  "query": "spike arrestor for switchboard",
+  "should": "pick",
+  "got": "P-0029",
+  "result": "right"
+ },
+ {
+  "query": "dynabolt",
+  "should": "pick",
+  "got": "P-0007",
+  "result": "right"
+ },
+ {
+  "query": "cordless drill with batteries",
+  "should": "pick",
+  "got": "P-0047",
+  "result": "right"
+ },
+ {
+  "query": "tool to tighten bolts to an exact torque",
+  "should": "pick",
+  "got": "P-0043",
+  "result": "right"
+ },
+ {
+  "query": "cable gland pg16",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "led panel",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "2 gang socket",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "SW-2G-13A",
+  "should": "ask",
+  "got": "P-0030",
+  "result": "WRONG"
+ },
+ {
+  "query": "mcb 63a",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "cordless drill 18v",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "armoured cable",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "hex bolt",
+  "should": "ask",
+  "got": "ask",
+  "result": "right"
+ },
+ {
+  "query": "safety boots size 9",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "mcb 40a curve c",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "led panel 60w",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "hex bolt m20 x 80mm",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "pvc pipe 50mm",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "cable tie 300mm",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "spanner 17mm",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "ceiling fan 48 inch",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "water heater",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "solar panel",
+  "should": "none",
+  "got": "none",
+  "result": "right"
+ },
+ {
+  "query": "concrete mixer",
+  "should": "none",
+  "got": "P-0007",
+  "result": "WRONG"
+ }
+]

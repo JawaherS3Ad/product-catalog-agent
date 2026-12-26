@@ -1,0 +1,15 @@
+# Pinned by the brief
+langchain==1.0.4
+langgraph==1.0.3
+
+# 1.0.9 and later import names that langgraph 1.0.3 does not have
+langgraph-prebuilt==1.0.8
+
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+fastembed==0.10.0
+huggingface-hub==2.8.0
+numpy==2.4.6
+python-dotenv==1.2.4
+pytest==9.2.0
+pytest-asyncio==1.5.0
